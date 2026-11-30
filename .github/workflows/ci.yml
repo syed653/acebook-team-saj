@@ -21,8 +21,8 @@ jobs:
     services:
       mongodb:
         image: mongo:7
-        ports:
-          - 3030:3030
+        ports: 
+            - 27017:27017
 
     steps:
       # Step 1: Get the repository code
