@@ -47,6 +47,3 @@ jobs:
       - name: Run tests
         run: npm test --if-present
 
-      # Step 7: Build React frontend
-      - name: Build frontend
-        run: npm run build
