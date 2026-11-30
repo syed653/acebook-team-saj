@@ -17,6 +17,12 @@ on:
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
+  
+    services:
+      mongodb:
+        image: mongo:7
+        ports:
+          - 3030:3030
 
     steps:
       # Step 1: Get the repository code
@@ -33,9 +39,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-     # Step 4: Start test server
-      - name: start test server
-        run: npm run start:test
+     # Step 4: Start test server in background
+      - name: start test server in background
+        run: npm run start:test &
 
       # Step 5: Run tests
       - name: Run tests
