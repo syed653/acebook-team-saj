@@ -18,4 +18,4 @@ export PORT=3000
 # export JWT_SECRET="..."
 
 pm2 start npm --name acebook -- start
-pm2 save
+pm2 save 
