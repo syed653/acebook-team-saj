@@ -13,19 +13,22 @@ jobs:
     name: deploy to ec2
     if: ${{ github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
-  
-  # Step 1: Checkout code
+
     steps:
+
+        # Step 1: Checkout code
       - name: Checkout repository
         uses: actions/checkout@v7
-  # Step 2: Run our secret keys
+
+        # Step 2: Run our secret keys
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-region: eu-west-2
-  # Step 3: Zip up code
+
+        # Step 3: Zip up code
       - name: Zip the app and upload to S3
         run: |
           aws deploy push \
@@ -33,9 +36,8 @@ jobs:
             --s3-location s3://${{ secrets.S3_BUCKET_NAME }}/app-revision-${{ github.event.workflow_run.head_sha }}.zip \
             --source . \
             --ignore-hidden-files
-# Deploy with s3
-
-# Step 4: send it to s3
+            
+        # Step 4: Deploy with s3
       - name: Trigger AWS CodeDeploy deployment
         run: |
             aws deploy create-deployment \
