@@ -15,3 +15,19 @@ fi
 # Make sure the target directory exists and is owned by ec2-user
 mkdir -p /home/ec2-user/acebook
 chown -R ec2-user:ec2-user /home/ec2-user/acebook
+
+# MongoDB 7.0 (the app's database)
+if ! command -v mongod >/dev/null 2>&1; then
+  cat > /etc/yum.repos.d/mongodb-org-7.0.repo << 'EOF'
+[mongodb-org-7.0]
+name=MongoDB Repository
+baseurl=https://repo.mongodb.org/yum/amazon/2023/mongodb-org/7.0/x86_64/
+gpgcheck=1
+enabled=1
+gpgkey=https://pgp.mongodb.com/server-7.0.asc
+EOF
+  yum install -y mongodb-mongosh-shared-openssl3
+  yum install -y mongodb-org
+fi
+
+systemctl enable --now mongod

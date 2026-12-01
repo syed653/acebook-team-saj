@@ -17,5 +17,5 @@ export PORT=3000
 # export MONGODB_URL="mongodb://..."
 # export JWT_SECRET="..."
 
-pm2 start npm --name acebook -- start
-pm2 save 
+pm2 start ./bin/www --name acebook
+pm2 save
