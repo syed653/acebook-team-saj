@@ -1,6 +1,5 @@
 #!/bin/bash
-# ApplicationStop: stop the running app. Must not fail on the first deploy,
-# when nothing is running yet.
+
 export PATH=$PATH:/usr/local/bin:/usr/bin
 
 if command -v pm2 >/dev/null 2>&1; then

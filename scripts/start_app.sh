@@ -1,5 +1,5 @@
 #!/bin/bash
-# ApplicationStart: files are in place now, so install app deps and start.
+
 set -euo pipefail
 export PATH=$PATH:/usr/local/bin:/usr/bin
 

@@ -1,5 +1,5 @@
 #!/bin/bash
-# ValidateService: confirm the app is actually responding.
+
 PORT=3000
 URL="http://localhost:${PORT}/"
 
