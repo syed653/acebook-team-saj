@@ -811,8 +811,8 @@
     {
       "id": "4QcBW061MrmOBLzVQmVWf",
       "type": "rectangle",
-      "x": -203.75258128680912,
-      "y": -123.81149635185216,
+      "x": -204.13431817949117,
+      "y": -123.78604722567343,
       "width": 1406.128750924061,
       "height": 861.4794918030628,
       "angle": 0,
@@ -830,8 +830,8 @@
         "type": 3
       },
       "seed": 644333631,
-      "version": 522,
-      "versionNonce": 1777045183,
+      "version": 523,
+      "versionNonce": 2060086154,
       "isDeleted": false,
       "boundElements": [
         {
@@ -843,7 +843,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1796220315685,
+      "updated": 1796221218934,
       "link": null,
       "locked": false,
       "created": 1796212066800
@@ -2597,22 +2597,22 @@
       "index": "b1p",
       "roundness": null,
       "seed": 537497983,
-      "version": 238,
-      "versionNonce": 645224799,
+      "version": 239,
+      "versionNonce": 1060853386,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1796220315685,
+      "updated": 1796221223360,
       "created": 1796215352467,
       "link": null,
       "locked": false,
-      "text": "CI/CD pipeline: Github Actions → AWS CodeDeploy → EC2",
+      "text": "CI/CD pipeline: Github Actions → AWS CodeDeploy → EC2 ",
       "fontSize": 46.575616925031966,
       "baseFontSize": null,
       "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top",
       "containerId": null,
-      "originalText": "CI/CD pipeline: Github Actions → AWS CodeDeploy → EC2",
+      "originalText": "CI/CD pipeline: Github Actions → AWS CodeDeploy → EC2 ",
       "autoResize": false,
       "lineHeight": 1.25,
       "labelPosition": null
