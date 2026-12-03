@@ -11,5 +11,6 @@ npm ci --omit=dev
 export NODE_ENV=production
 export PORT=3000
 
+pm2 delete all 2>/dev/null || true
 pm2 start ./bin/www --name acebook
-pm2 save 
+pm2 save
