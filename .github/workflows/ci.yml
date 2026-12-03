@@ -4,15 +4,10 @@ name: CI Workflow
 # When should the workflow run?
 on:
   push:
-    branches:
-      - main
-      
-
+    branches: [main, develop]
   pull_request:
-    branches:
-      - main
-      
-
+    branches: [main, develop]
+    
 # Jobs to execute
 jobs:
   build-and-test:
